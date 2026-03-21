@@ -1,7 +1,0 @@
-﻿# Ignorar ficheiros do sistema
-Thumbs.db
-.DS_Store
-
-# Ignorar ficheiros temporários
-*.log
-*.tmp
